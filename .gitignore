@@ -1,0 +1,19 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Folder/Poinnters/.vs/Poinnters.slnx
+/Folder/Poinnters
+/Folder/Project1/x64/Debug
+/Folder/RockPaperScissors/.vs/RockPaperScissors.slnx
+/Folder/Project1/Project1/x64/Debug/Project1.exe.recipe
+/Folder/Project1/Project1/x64/Debug/Project1.ilk
+/Folder/Project1/Project1/x64/Debug/Project1.log
+/Folder/Project1/Project1.slnx
+/Folder/Project1/Project1.vcxproj
+/Folder/Project1/Project1.vcxproj.filters
+/Folder/Project1/Project1.vcxproj.user
+/Folder/UnitTestGame/x64/Debug
+/Folder/UnitTest/UnitTest.vcxproj.filters
+/Folder/UnitTest/UnitTest.vcxproj.user
+/Folder
